@@ -1,2 +1,2 @@
 # ECOLOOP-AI
-https://ecoloop-ai.netlify.com
+https://ecoloop-ai.netlify.app
